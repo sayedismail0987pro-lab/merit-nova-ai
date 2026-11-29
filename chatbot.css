@@ -1329,3 +1329,27 @@ body.dark-theme .selected-file {
     height: 23px;
     display: block;
 }
+
+/* FIX: WHITE TEXT IN DARK MODE */
+
+body.dark-theme .message,
+body.dark-theme .message p,
+body.dark-theme .message-content,
+body.dark-theme .chat-message,
+body.dark-theme .chat-message p,
+body.dark-theme .welcome-section,
+body.dark-theme .welcome-section p {
+    color: #ffffff !important;
+}
+
+/* Chat input text */
+body.dark-theme textarea,
+body.dark-theme input {
+    color: #ffffff !important;
+}
+
+/* Placeholder text */
+body.dark-theme textarea::placeholder,
+body.dark-theme input::placeholder {
+    color: #c4b5d8 !important;
+}
