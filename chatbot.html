@@ -1,162 +1,111 @@
-
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
     <title>Merit Nova AI | Intelligent Learning Workspace</title>
-
     <meta name="description"
         content="Merit Nova AI - Your personal AI-powered student learning assistant.">
-
     <meta name="theme-color" content="#20213d">
-
     <link rel="stylesheet" href="chatbot.css">
 </head>
-
 <body>
-
     <div class="app-layout">
-
         <!-- ==================================
              LEFT SIDEBAR
         =================================== -->
-
         <aside class="sidebar" id="sidebar">
-
             <!-- BRAND -->
             <div class="sidebar-brand">
-
                 <div class="brand-symbol">
-                    M<span>✦</span>
+       M<span>✦</span>
                 </div>
-
-                <div class="brand-name">
+     <div class="brand-name">
                     Merit Nova <strong>AI</strong>
                     <small>LEARN SMARTER. THINK BIGGER.</small>
                 </div>
-
-                <button
+         <button
                     type="button"
                     class="sidebar-close"
                     id="sidebarClose"
                     aria-label="Close sidebar">
                     ×
                 </button>
-
             </div>
-
             <!-- NEW CHAT -->
-            <button
+          <button
                 type="button"
                 class="new-chat-button"
                 id="newChatButton">
-
                 <span>＋</span>
                 <span>New Chat</span>
-
-            </button>
-
-            <!-- SIDEBAR NAVIGATION -->
+          </button>
+    <!-- SIDEBAR NAVIGATION -->
             <nav class="sidebar-menu" aria-label="Workspace navigation">
-
                 <button
                     type="button"
                     class="sidebar-link"
                     id="searchChatsButton">
-
-                    <span class="menu-icon">⌕</span>
-                    <span>Search Chats</span>
-
+                <span class="menu-icon">⌕</span>
+               <span>Search Chats</span>
                 </button>
-
                 <button
                     type="button"
                     class="sidebar-link"
                     id="scheduledButton">
-
                     <span class="menu-icon">▦</span>
                     <span>Scheduled</span>
-
                 </button>
-
                 <button
                     type="button"
                     class="sidebar-link"
                     id="libraryButton">
-
                     <span class="menu-icon">▤</span>
                     <span>Library</span>
-
                 </button>
-
                 <button
                     type="button"
                     class="sidebar-link"
                     id="meetingSummaryButton">
-
                     <span class="menu-icon">▧</span>
                     <span>Meeting Summary</span>
-
                 </button>
-
             </nav>
-
             <!-- CHAT SEARCH -->
             <div class="sidebar-search" id="sidebarSearch">
-
                 <input
                     type="search"
                     id="chatSearchInput"
                     placeholder="Search your conversations..."
                     aria-label="Search previous chats">
-
             </div>
-
             <!-- RECENT CONVERSATIONS -->
             <section class="recent-section">
-
                 <div class="recent-heading">
-
                     <span>Recent Chats</span>
-
                     <span
                         class="recent-count"
                         id="recentCount">
                         0
                     </span>
-
                 </div>
-
                 <div
                     class="recent-list"
                     id="recentChats">
-
                     <p class="empty-history">
                         Your conversations will appear here.
                     </p>
-
                 </div>
-
             </section>
-
             <!-- COLLAPSIBLE SUBJECTS -->
             <details class="subject-navigation">
-
                 <summary>
-
                     <span class="subject-heading">
                         YOUR SUBJECTS
                     </span>
-
                     <span class="subject-arrow">⌄</span>
-
                 </summary>
-
                 <div class="subject-list">
-
                     <button
                         type="button"
                         class="subject-link mathematics"
@@ -164,7 +113,6 @@
                         <span>∑</span>
                         Mathematics
                     </button>
-
                     <button
                         type="button"
                         class="subject-link physics"
@@ -172,7 +120,6 @@
                         <span>⚛</span>
                         Physics
                     </button>
-
                     <button
                         type="button"
                         class="subject-link chemistry"
@@ -180,7 +127,6 @@
                         <span>⚗</span>
                         Chemistry
                     </button>
-
                     <button
                         type="button"
                         class="subject-link computer-science"
@@ -188,23 +134,15 @@
                         <span>⌘</span>
                         Computer Science
                     </button>
-
                 </div>
-
             </details>
-
             <!-- USER PROFILE -->
             <div class="sidebar-profile">
-
                 <div class="profile-avatar">M</div>
-
                 <div class="profile-details">
-
                     <strong>Merit Nova User</strong>
                     <span>Student Workspace</span>
-
                 </div>
-
                 <button
                     type="button"
                     class="settings-button"
@@ -212,23 +150,15 @@
                     aria-label="Settings">
 
                     ⚙
-
                 </button>
-
             </div>
-
         </aside>
-
-
         <!-- ==================================
              MAIN WORKSPACE
         =================================== -->
-
         <main class="main-workspace">
-
             <!-- TOP BAR -->
             <header class="topbar">
-
                 <button
                     type="button"
                     class="menu-toggle"
@@ -236,30 +166,20 @@
                     aria-label="Open sidebar">
 
                     ☰
-
                 </button>
-
                 <div class="topbar-title">
-
                     <span>Merit Nova AI</span>
-
                     <small>
                         Intelligent Learning Workspace
                     </small>
-
                 </div>
-
                 <div class="topbar-actions">
-
                     <a
                         href="#userInput"
                         class="chat-search-link">
-
                         <span>⌕</span>
                         <span>Search AI for Study</span>
-
                     </a>
-
                     <button
                         type="button"
                         class="topbar-button"
@@ -268,333 +188,257 @@
                         title="Change appearance">
 
                         ☾
-
                     </button>
-
                 </div>
-
             </header>
-
-
             <!-- ==================================
                  WELCOME SCREEN
             =================================== -->
-
             <section
                 class="welcome-section"
                 id="welcomeSection">
-
                 <div class="welcome-symbol">
-
                     <div class="welcome-logo">
                         M<span>✦</span>
                     </div>
-
                 </div>
-
                 <span class="welcome-label">
                     YOUR PERSONAL AI LEARNING SPACE
                 </span>
-
                 <h1>
                     Welcome to
                     <span>Merit Nova AI</span>
                 </h1>
-
                 <p class="subtitle">
                     Your intelligent learning companion.
                     Ask questions, explore concepts and
                     make learning easier every day.
                 </p>
-
                 <!-- SUBJECT SUGGESTIONS -->
                 <div class="suggestions">
-
                     <button
                         type="button"
                         class="suggestion-card"
                         data-subject="Mathematics">
-
                         <span class="suggestion-icon math-icon">
                             ∑
                         </span>
-
                         <span class="suggestion-content">
-
                             <strong>Mathematics</strong>
-
                             <small>
                                 Understand and solve problems
                             </small>
-
                         </span>
-
                         <span class="card-arrow">↗</span>
-
                     </button>
-
                     <button
                         type="button"
                         class="suggestion-card"
                         data-subject="Physics">
-
                         <span class="suggestion-icon physics-icon">
                             ⚛
                         </span>
-
                         <span class="suggestion-content">
-
                             <strong>Physics</strong>
-
                             <small>
                                 Explore scientific concepts
                             </small>
-
                         </span>
-
                         <span class="card-arrow">↗</span>
-
                     </button>
-
                     <button
                         type="button"
                         class="suggestion-card"
                         data-subject="Chemistry">
-
                         <span class="suggestion-icon chemistry-icon">
                             ⚗
                         </span>
-
                         <span class="suggestion-content">
-
                             <strong>Chemistry</strong>
-
                             <small>
                                 Learn reactions and principles
                             </small>
-
                         </span>
-
                         <span class="card-arrow">↗</span>
-
                     </button>
-
                     <button
                         type="button"
                         class="suggestion-card"
                         data-subject="Computer Science">
-
                         <span class="suggestion-icon computer-icon">
                             ⌘
                         </span>
-
                         <span class="suggestion-content">
-
                             <strong>Computer Science</strong>
-
                             <small>
                                 Explore coding and technology
                             </small>
-
                         </span>
-
                         <span class="card-arrow">↗</span>
-
                     </button>
-
                 </div>
-
                 <p class="welcome-hint">
                     Choose a subject or start typing below.
                 </p>
-
             </section>
-
-
             <!-- ==================================
                  CHAT CONVERSATION
             =================================== -->
-
             <section
                 class="conversation-area"
                 id="conversationArea"
                 aria-label="Chat conversation">
-
                 <div
                     class="chat-box"
                     id="chatBox"
                     aria-live="polite"
                     aria-relevant="additions text">
-
                     <!-- INITIAL GREETING -->
                     <div
                         class="message bot-message"
                         id="greetingMessage">
-
                         Hello! 👋 I'm your AI study assistant.
                         What would you like to learn today?
-
                     </div>
-
                 </div>
-
             </section>
-
-
             <!-- ==================================
                  MESSAGE COMPOSER
             =================================== -->
-
             <section class="composer-section">
-
                 <!-- ATTACHMENT MENU -->
                 <div
                     class="attachment-menu"
                     id="attachmentMenu">
-
                     <button
                         type="button"
                         id="uploadImageButton">
-
                         <span>▧</span>
                         Upload photo
-
                     </button>
-
                     <button
                         type="button"
                         id="uploadFileButton">
-
                         <span>📎</span>
                         Upload document
-
                     </button>
-
                 </div>
-
                 <!-- SELECTED FILES -->
                 <div
                     class="selected-files"
                     id="selectedFiles">
                 </div>
-
                 <!-- INPUT FORM -->
-                <form
-                    class="input-area"
-                    id="chatForm">
+                
+<form class="input-area" id="chatForm">
+    <button
+        type="button"
+        class="attach-button"
+        id="attachButton"
+        aria-label="Add attachment"
+        title="Add attachment"
+    >＋</button>
 
-                    <!-- ADD ATTACHMENT -->
-                    <button
-                        type="button"
-                        class="attach-button"
-                        id="attachButton"
-                        aria-label="Add attachment"
-                        title="Add attachment">
+    <input
+        type="text"
+        id="userInput"
+        placeholder="Ask anything about your studies..."
+        autocomplete="off"
+    >
 
-                        ＋
+    <div class="composer-actions">
 
-                    </button>
+        <button
+            type="button"
+            class="tool-button"
+            id="imageButton"
+            aria-label="Upload image"
+            title="Upload image"
+        >▧</button>
 
-                    <!-- USER MESSAGE -->
-                    <input
-                        type="text"
-                        id="userInput"
-                        placeholder="Ask anything about your studies..."
-                        autocomplete="off"
-                        aria-label="Write your message">
+        <button
+            type="button"
+            class="tool-button"
+            id="fileButton"
+            aria-label="Upload file"
+            title="Upload file"
+        >📎</button>
 
-                    <!-- COMPOSER ACTIONS -->
-                    <div class="composer-actions">
+       
+<button
+    type="button"
+    class="tool-button microphone-button"
+    id="micButton"
+    aria-label="Start voice input"
+    title="Start voice input">
 
-                        <button
-                            type="button"
-                            class="tool-button"
-                            id="imageButton"
-                            aria-label="Upload image"
-                            title="Upload image">
+    <svg
+        class="mic-svg"
+        viewBox="0 0 24 24"
+        width="23"
+        height="23"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="1.8"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        aria-hidden="true">
+        <rect x="9" y="2.5" width="6" height="12" rx="3"/>
+        <path d="M5.5 11.5a6.5 6.5 0 0 0 13 0"/>
+        <path d="M12 18v3.5M8.5 21.5h7"/>
+    </svg>
 
-                            ▧
+</button>
 
-                        </button>
 
-                        <button
-                            type="button"
-                            class="tool-button"
-                            id="fileButton"
-                            aria-label="Upload file"
-                            title="Upload document">
+        <button
+            type="button"
+            class="tool-button stop-mic-button"
+            id="stopMicButton"
+            aria-label="Stop voice input"
+            title="Stop recording"
+            hidden
+        >■</button>
 
-                            📎
+        <button
+            type="submit"
+            class="send-button"
+            id="sendButton"
+            aria-label="Send message"
+            title="Send message"
+            hidden
+        >↑</button>
 
-                        </button>
+    </div>
 
-                        <button
-                            type="button"
-                            class="tool-button microphone-button"
-                            id="micButton"
-                            aria-label="Start voice input"
-                            title="Start or stop voice input">
+    <input type="file" id="imageInput" accept="image/*" hidden>
 
-                            🎙
-
-                        </button>
-
-                        <button
-                            type="submit"
-                            class="send-button"
-                            id="sendButton"
-                            aria-label="Send message"
-                            title="Send message">
-
-                            ↑
-
-                        </button>
-
-                    </div>
-
-                    <!-- HIDDEN FILE INPUTS -->
-                    <input
-                        type="file"
-                        id="imageInput"
-                        accept="image/*"
-                        hidden>
-
-                    <input
-                        type="file"
-                        id="fileInput"
-                        accept=".pdf,.doc,.docx,.txt,.ppt,.pptx,.xls,.xlsx"
-                        hidden>
-
-                </form>
+    <input
+        type="file"
+        id="fileInput"
+        accept=".pdf,.doc,.docx,.txt,.ppt,.pptx,.xls,.xlsx"
+        hidden
+    >
+</form>
 
                 <!-- FOOTER -->
                 <p class="footer-note">
                     Merit Nova AI can make mistakes.
                     Please double-check important information.
                 </p>
-
             </section>
-
         </main>
-
     </div>
-
-
     <!-- ==================================
          NOTIFICATION
     =================================== -->
-
     <div
         class="toast-message"
         id="toastMessage"
         role="status"
         aria-live="polite">
     </div>
-
-
     <!-- JAVASCRIPT -->
     <script src="chatbot.js"></script>
-
 </body>
-
 </html>
