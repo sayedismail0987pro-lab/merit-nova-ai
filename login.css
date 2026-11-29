@@ -235,3 +235,48 @@ body {
         font-size: 23px;
     }
 }
+
+/* GOOGLE AND APPLE OFFICIAL SOCIAL BUTTONS */
+
+.social-button {
+    width: 100%;
+    min-height: 52px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    background: #ffffff;
+    border: 1px solid #dadce0;
+    border-radius: 10px;
+    color: #202124;
+    font-size: 15px;
+    font-weight: 600;
+    font-family: Arial, sans-serif;
+    cursor: pointer;
+    transition: background 0.2s ease, box-shadow 0.2s ease;
+}
+
+.social-button:hover {
+    background: #f8f9fa;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.12);
+}
+
+/* Official four-colour Google G */
+.google-icon {
+    width: 21px;
+    height: 21px;
+    flex-shrink: 0;
+}
+
+/* Black Apple logo */
+.apple-icon {
+    width: 21px;
+    height: 21px;
+    flex-shrink: 0;
+    color: #000000;
+}
+
+/* Apple button text */
+.apple-button {
+    color: #000000;
+}
