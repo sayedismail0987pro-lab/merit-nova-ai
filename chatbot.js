@@ -100,7 +100,6 @@ function getCurrentChat() {
     return chats.find(
         chat => chat.id === currentChatId
     );
-}
 /* =========================================
    RECENT CHAT LIST
 ========================================= */
@@ -507,10 +506,7 @@ let speechBaseText = "";
 let speechSessionText = "";
 
 const recognitionSupported = Boolean(SpeechRecognition);
-
 /* UPDATE MICROPHONE AND SEND BUTTONS */
-
-
 function updateComposerButtons() {
     const hasText = userInput.value.trim().length > 0;
 
@@ -547,9 +543,6 @@ function updateComposerButtons() {
         sendButton.hidden = !hasText;
     }
 }
-
-
-
 /* UPDATE BUTTONS WHEN STUDENT TYPES */
 userInput.addEventListener("input", updateComposerButtons);
 
